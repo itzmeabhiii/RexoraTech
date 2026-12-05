@@ -1,0 +1,88 @@
+{
+  "site": {
+    "brand": "RexoraTech",
+    "tagline": "Technology that moves your business forward.",
+    "email": "rexoratech.dl@gmail.com",
+    "location": "India"
+  },
+  "home": {
+    "eyebrow": "REXORATECH · TECHNOLOGY & BUSINESS SOLUTIONS",
+    "headline": "Smarter technology. Better business.",
+    "description": "We build practical digital solutions that simplify operations, strengthen your brand and help your business grow.",
+    "primaryCta": "Explore our solutions",
+    "secondaryCta": "Discuss a Project"
+  },
+  "about": {
+    "title": "Technology built around your business",
+    "body": "RexoraTech helps businesses work smarter through digital experiences, automation and technology-led solutions. From a professional online presence to streamlined everyday operations, we focus on solutions that are useful, reliable and built around real business needs."
+  },
+  "technologies": [
+    {
+      "id": "web-development",
+      "title": "Website Designing & Development",
+      "description": "Responsive, professional websites that present your business clearly and help customers take the next step.",
+      "icon": "✦"
+    },
+    {
+      "id": "business-automation",
+      "title": "Business Automation",
+      "description": "Reduce repetitive work and connect everyday processes with practical automation.",
+      "icon": "⚙"
+    },
+    {
+      "id": "sheets-excel",
+      "title": "Excel & Google Sheets Automation",
+      "description": "Custom trackers, dashboards, reports, formulas and workflow automation for your data.",
+      "icon": "▦"
+    },
+    {
+      "id": "ai-integration",
+      "title": "AI Integration & Solutions",
+      "description": "Bring AI into business workflows to make information and routine tasks easier to manage.",
+      "icon": "✧"
+    },
+    {
+      "id": "whatsapp",
+      "title": "WhatsApp Marketing & Automation",
+      "description": "Improve customer communication with structured messaging and useful automation.",
+      "icon": "◉"
+    },
+    {
+      "id": "digital-marketing",
+      "title": "Digital Marketing & Social Media",
+      "description": "Build a consistent digital presence with social media support and campaign creatives.",
+      "icon": "↗"
+    },
+    {
+      "id": "custom-software",
+      "title": "Custom Software Solutions",
+      "description": "Purpose-built tools and portals designed around the way your team works.",
+      "icon": "⌘"
+    }
+  ],
+  "projects": [
+    {
+      "id": "item-mx9poj4atokc6",
+      "title": "SM Industries",
+      "category": "Webite Development",
+      "description": "SM Industries is an industrial manufacturing company specializing in the manufacturing of hose end fittings.",
+      "image": "https://drive.google.com/file/d/1Uy8g0FwWiOCmvdn-GHBYP0AYeaXdvloa/view?usp=drive_link",
+      "link": "https://www.smindustriesfbd.in/",
+      "technologies": ""
+    },
+    {
+      "id": "item-mx9qdgvq2ncfa",
+      "title": "TripSawara",
+      "category": "Website Development",
+      "description": "Thoughtfully planned domestic and international holidays crafted by dedicated travel consultants.",
+      "image": "https://drive.google.com/thumbnail?id=1ZZQkIXUTjqd_wM89nT0ivYcMxAgf03oT&sz=w1600",
+      "link": "",
+      "technologies": "HTML, CSS and JS"
+    }
+  ],
+  "contact": {
+    "title": "Let's build something useful",
+    "description": "Tell us what you are looking to improve. We will get back to you to discuss the right solution.",
+    "email": "rexoratech.dl@gmail.com"
+  }
+}
